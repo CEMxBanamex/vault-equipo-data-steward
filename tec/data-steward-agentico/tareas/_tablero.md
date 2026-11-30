@@ -1,6 +1,6 @@
 ---
 tipo: tablero
-fecha: 2026-11-29
+fecha: 2026-11-30
 autor: vault-bot
 resumen: Estado de las tareas del equipo (hitos, bloqueos, vencidas, lo próximo y el avance por persona). Léelo al empezar.
 ---
@@ -8,7 +8,7 @@ resumen: Estado de las tareas del equipo (hitos, bloqueos, vencidas, lo próximo
 
 _Lo genera GitHub Actions a partir de los archivos de `tareas/`. No lo edites a mano: marca tus tareas en tu archivo. Cómo funciona: [[tec/data-steward-agentico/tareas/_index|tareas]]._
 
-**Actualizado:** 2026-11-29 (Ciudad de México). **Semana en curso:** Semana 3 · 23 al 29 nov.
+**Actualizado:** 2026-11-30 (Ciudad de México). **Semana en curso:** Semana 1 · 9 al 13 nov.
 
 **Avance general:** 53 de 79 listas (67 %) · 3 en proceso · 3 bloqueadas · 20 pendientes.
 
@@ -56,11 +56,10 @@ _Lo genera GitHub Actions a partir de los archivos de `tareas/`. No lo edites a 
 | **S3-17** Intención mixta | [[tec/data-steward-agentico/tareas/carlos-ramos\|Carlos Ramos]] | 28/11 | Pendiente |
 | **S3-18** Evaluación del enrutador | [[tec/data-steward-agentico/tareas/carlos-ramos\|Carlos Ramos]] | 28/11 | Pendiente |
 | **S3-27** Prueba de instrucciones inyectadas | [[tec/data-steward-agentico/tareas/iris\|Iris]] | 28/11 | Pendiente |
+| **S3-28** Presentación final y entrega | [[tec/data-steward-agentico/tareas/iris\|Iris]] | 29/11 | Pendiente |
 
 ## Vencen hoy y mañana
-| Tarea | Responsable | Vence | Estado |
-|---|---|---|---|
-| **S3-28** Presentación final y entrega | [[tec/data-steward-agentico/tareas/iris\|Iris]] | hoy | Pendiente |
+_Nada vence hoy ni mañana._
 
 ## Se destrabaron
 _Pendientes cuyas dependencias ya están listas: se pueden empezar._
